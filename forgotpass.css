@@ -1,0 +1,155 @@
+*{
+    text-decoration: none;
+    font-family: "IBM Plex Mono", monospace;
+}
+.Page1{
+    display: grid;
+    min-height: 100vh;
+    width: 100%;
+    background-image: url("BG21.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bar1{
+    background-color: rgb(27, 19, 45);
+    border: 5px solid black;
+    border-radius: 15px;
+    height: 120px;
+    grid-column: 1 ;
+    display: grid;
+    grid-template-columns: 7fr .8fr .8fr .8fr .8fr;
+    gap: 10px;
+}
+.logo{ 
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.logo img{
+    border-radius: 15px;
+    border: 2px solid black;
+}
+.signup{
+    border: 3px solid black;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 2rem;
+    align-self: center;
+    justify-self: center;
+    background-color: rgb(255, 255, 255);
+}
+.home{
+    border: 3px solid black;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 2rem;
+    align-self: center;
+    justify-self: center;
+    background-color: rgb(255, 255, 255);
+}
+.login{
+    border: 3px solid black;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 2rem;
+    align-self: center;
+    justify-self: center;
+    background-color: rgb(255, 255, 255);
+}
+.aboutus{
+    border: 3px solid black;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 2rem;
+    align-self: center;
+    justify-self: center;
+    background-color: rgb(255, 255, 255);
+}
+.home:hover{
+    opacity: 1;
+    background-color: rgb(84, 159, 162);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.signup:hover{
+    opacity: 1;
+    background-color: rgb(84, 159, 162);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.login:hover{
+    opacity: 1;
+    background-color: rgb(84, 159, 162);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.aboutus:hover{
+    opacity: 1;
+    background-color: rgb(84, 159, 162);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.subpage1{
+    display: flex;
+    flex-direction: column;
+    justify-self: end;
+    align-self: start;
+    align-items: center;
+    justify-content: start;
+
+    height: auto;
+    width: 430px;
+    background-color: rgb(255, 255, 255);
+    border: 3px solid black;
+
+    font-size: 2rem;
+    margin-right: 100px;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 10px 10px 10px black;
+}
+.subhead{
+    font-size: 2rem;
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    align-self: flex-center;
+    justify-self: start;
+}
+.input1 {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    border: 0.2px solid black;
+    border-radius: 5px;
+    align-self: center;
+    justify-self: center;
+    box-shadow: 2px 2px 5px grey;
+}
+.button1{
+    width: 110%;
+    padding: 14px;
+    font-size: 1.4rem;
+    margin-top: 8px;
+    border-radius: 5px;
+    border: .2px solid black;
+    box-shadow: 2px 2px 5px grey;
+    text-align: start;
+}
+#signuptext{
+    font-size: 1.5rem;
+    margin-top: 15px;
+    text-align: end;
+}
+#forgotpass{
+    font-size: 1.5rem;
+    margin-top: 10px;
+    text-align: end;
+}
+.form1{
+    margin-right: 30px;
+}

@@ -1,0 +1,123 @@
+/* Global Reset and Link Styling */
+* {
+    text-decoration: none;
+    margin: 0; /* Added to ensure full control over layout */
+    padding: 0; /* Added to ensure full control over layout */
+    box-sizing: border-box; /* Highly recommended for layout */
+}
+
+/* Main Page Container */
+.Page1 {
+    display: flex; /* Changed from grid to flex for simpler vertical stacking */
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+    background-image: url("BG21.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed; /* Optional: Makes the background static */
+    padding: 20px; /* Add some padding around the main content */
+}
+
+/* Navigation Bar Styling */
+.bar1 {
+    background-color: rgb(27, 19, 45);
+    border: 5px solid black;
+    border-radius: 15px;
+    height: 120px;
+    display: flex; /* Use flexbox for the navigation bar */
+    justify-content: space-between; /* Space out the items */
+    align-items: center; /* Vertically center the items */
+    padding: 0 20px; /* Padding on the sides */
+    margin-bottom: 20px; /* Space below the navigation bar */
+}
+
+.logo img {
+    border-radius: 15px;
+    border: 2px solid black;
+    height: 100px;
+    width: 200px;
+}
+
+/* Styling for Nav Links (Combined for efficiency) */
+.signup, .home, .login, .aboutus {
+    border: 3px solid black;
+    padding: 10px 15px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 1.5rem; /* Slightly smaller for better fit */
+    background-color: rgb(255, 255, 255);
+    margin: 0 5px; /* Add space between links */
+    min-width: 100px; /* Ensures consistent button size */
+}
+
+.bar1 a {
+    color: black;
+    font-weight: bold;
+}
+
+/* About Us Subpage Container */
+.subpage1 {
+    display: flex;
+    flex-direction: column;
+    /* Removed justify-self/align-self/align-items/justify-content to let the flex parent (.Page1) handle centering */
+    
+    /* Center the subpage in the middle of the screen */
+    align-self: center; 
+    
+    /* New size and visual properties */
+    min-height: 70vh;
+    max-width: 1200px; /* Increased max width slightly */
+    width: 90%; /* Use a percentage for better responsiveness */
+    background-color: rgba(255, 255, 255, 0.95); /* Slightly transparent background */
+    border: 5px solid black;
+    font-size: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 10px 10px 10px black;
+    padding: 40px; /* Increased internal padding */
+}
+
+/* Headings */
+.subhead {
+    font-size: 4rem; /* Adjusted for balance */
+    margin-bottom: 10px;
+    color: black;
+    font-weight: bold;
+}
+
+.subhead2 {
+    font-size: 2.5rem; /* Adjusted for balance */
+    margin-bottom: 30px;
+    color: #333; /* Dark gray for a softer look */
+    font-weight: normal;
+}
+
+/* New Container for Side-by-Side Content */
+.team-info-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around; /* Space between the list and the logo */
+    align-items: center; /* Vertically align them in the center */
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Member List Styling */
+.members-list {
+    font-size: 1.8rem;
+    line-height: 1.8; /* Better spacing for readability */
+    list-style-type: disc; /* Use standard disc bullets */
+    padding-left: 30px; /* Standard list padding */
+}
+
+.members-list li {
+    margin-bottom: 10px;
+}
+
+/* Team Logo Styling */
+.team-logo img {
+    border: 4px solid black;
+    border-radius: 50%; /* Make the logo image circular */
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    display: block; /* Remove any inline-block spacing issues */
+}

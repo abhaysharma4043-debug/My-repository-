@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="test3.css">
+    <title>2-Bigha | Sign Up</title>
+</head>
+<body>
+    <div class="page-container">
+        <header class="header-nav">
+            <div class="logo">
+                <a href="http://127.0.0.1:5500/Homepage.html"><img src="2b12.png" alt="2-Bigha Logo"></a>
+            </div>
+            <nav class="nav-links">
+                <a href="http://127.0.0.1:5500/Aboutus.html" class="nav-item">About</a>
+                <a href="http://127.0.0.1:5500/Signup.html" class="nav-item active-page">Signup</a>
+                <a href="http://127.0.0.1:5500/Login.html" class="nav-item">Login</a>
+                <a href="http://127.0.0.1:5500/Homepage.html" class="nav-item">Home</a>
+            </nav>
+        </header>
+
+        <main class="signup-content">
+            <div class="form-card">
+                <h1 class="card-heading">Create Your Account</h1>
+                <form action="/submit_signup" method="post" class="signup-form">
+                    
+                    <label for="firstName" class="visually-hidden">First Name</label>
+                    <input type="text" id="firstName" name="first_name" placeholder="First Name" required class="form-input">
+                    
+                    <label for="lastName" class="visually-hidden">Last Name</label>
+                    <input type="text" id="lastName" name="last_name" placeholder="Last Name" required class="form-input">
+                    
+                    <label for="email" class="visually-hidden">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Email Address" required class="form-input">
+                    
+                    <label for="phone" class="visually-hidden">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Phone Number" required class="form-input">
+                    
+                    <label for="password" class="visually-hidden">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Password (min 8 characters)" required class="form-input">
+                    
+                    <button type="submit" class="submit-button">Sign Up</button>
+
+                    <p class="login-link-text">
+                        Already have an account? <a href="http://127.0.0.1:5500/Login.html">Log in here</a>
+                    </p>
+                </form>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

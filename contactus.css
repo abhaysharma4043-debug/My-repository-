@@ -1,0 +1,146 @@
+*{
+    text-decoration: none;
+    font-family: "IBM Plex Mono", monospace;
+}
+.Page1{
+    display: grid;
+    min-height: 100vh;
+    width: 100%;
+    background-image: url("BG21.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bar1{
+    background-color: rgb(27, 19, 45);
+    border: 5px solid black;
+    border-radius: 15px;
+    height: 120px;
+    grid-column: 1 ;
+    display: grid;
+    grid-template-columns: 7fr .8fr .8fr .8fr .8fr;
+    gap: 10px;
+    
+}
+.logo{
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.logo img{
+    border-radius: 15px;
+    border: 2px solid black;
+}
+.signup{
+    border: 3px solid black;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 2rem;
+    align-self: center;
+    justify-self: center;
+    background-color: rgb(255, 255, 255);
+}
+
+.home{
+    border: 3px solid black;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 2rem;
+    align-self: center;
+    justify-self: center;
+    background-color: rgb(255, 255, 255);
+}
+.login{
+    border: 3px solid black;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 2rem;
+    align-self: center;
+    justify-self: center;
+    background-color: rgb(255, 255, 255);
+}
+.aboutus{
+    border: 3px solid black;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 2rem;
+    align-self: center;
+    justify-self: center;
+    background-color: rgb(255, 255, 255);
+    color: white;
+}
+.home:hover{
+    opacity: 1;
+    background-color: rgb(84, 159, 162);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.signup:hover{
+    opacity: 1;
+    background-color: rgb(84, 159, 162);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.login:hover{
+    opacity: 1;
+    background-color: rgb(84, 159, 162);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.aboutus:hover{
+    opacity: 1;
+    background-color: rgb(84, 159, 162);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.subpage1{
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    align-self: center;
+    align-items: start;
+    justify-content: start;
+
+    height: auto;
+    width: 1000px;
+    background-color: rgba(255, 255, 255);
+    border: 5px solid black;
+
+    font-size: 2rem;
+    border-radius: 15px;
+    box-sizing: border-box;
+    box-shadow: 10px 10px 10px black;
+}
+
+.billugang{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 230px;
+    
+}
+.billugang img{
+    border-radius: 50%;
+}
+.subhead{
+    font-size: 5rem;
+    text-align: start;
+    margin-left: 50px;
+    color: black;
+    font-weight: bold;
+    align-self: flex-start;
+    justify-self: center;
+}
+.subhead2{
+    font-size: 3rem;
+    text-align: start;
+    margin-left: 60px;
+    color: black;
+    font-weight: bold;
+    align-self: flex-start;
+    justify-self: center;
+}
+
+
